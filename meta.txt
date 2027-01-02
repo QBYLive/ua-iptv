@@ -1,2 +1,2 @@
-updated: 2027-01-01 14:01 EET
-alive: 65 / 160
+updated: 2027-01-02 13:41 EET
+alive: 69 / 150
